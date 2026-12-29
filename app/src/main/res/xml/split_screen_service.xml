@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Split screen helper. It only sends the system "toggle split screen" command when the user taps
+  the button in Float Launcher. It does not request window content, does not receive events,
+  and cannot perform gestures.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityFlags="flagDefault"
+    android:canPerformGestures="false"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/a11y_description"
+    android:settingsActivity="com.arpit.floatlauncher.MainActivity" />

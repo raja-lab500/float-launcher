@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Float Launcher</string>
+    <string name="freeform_test_label">Freeform test</string>
+    <string name="a11y_label">Float Launcher split screen</string>
+    <string name="a11y_description">Adds a Split screen button in Float Launcher. This service only sends the system split-screen command when you tap that button. It does not read or record anything on your screen, does not watch your taps, and cannot perform gestures.</string>
+</resources>
