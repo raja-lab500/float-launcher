@@ -19,6 +19,8 @@ It only uses what a normal app is allowed to do. It does not root the phone, and
 
 ## Download
 
+Download the latest debug APK: [apk/float-launcher-v1.0.1-debug.apk](https://github.com/raja-lab500/float-launcher/raw/main/apk/float-launcher-v1.0.1-debug.apk). It is a debug build, so to sideload it, allow installs from unknown sources on your phone when Android asks.
+
 Debug APK (v1.0.1): https://drive.google.com/file/d/19lduR-WjQGMWzckMB2MQJ3LQn5IcZTmc/view?usp=drivesdk
 
 You can also build it yourself (see Build steps), or get the APK from the **Build APK** workflow run on the Actions tab. Allow installs from this source on your phone.
